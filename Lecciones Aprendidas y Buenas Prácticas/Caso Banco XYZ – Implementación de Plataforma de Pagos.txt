@@ -1,0 +1,27 @@
+Título: Lecciones Aprendidas – Proyecto Banco XYZ  
+Fecha: Julio 2025  
+Responsable: PMO (Oficina de Proyectos)  
+
+Descripción del Proyecto:  
+Implementación de una plataforma de pagos digitales en el Banco XYZ, que incluyó integración con sistemas core bancarios y aplicaciones móviles.  
+
+Problemas encontrados:  
+1. Falta de pruebas de carga en la fase inicial.  
+   - Impacto: El sistema colapsó durante las primeras pruebas en producción.  
+   - Consecuencia: Retraso de 3 semanas en la entrega final.  
+
+2. Deficiencias en la comunicación entre equipos de Bogotá y Ciudad de México.  
+   - Impacto: Repetición de esfuerzos y duplicación de módulos de código.  
+   - Consecuencia: Incremento del 15% en el presupuesto del proyecto.  
+
+Buenas prácticas recomendadas:  
+- Incluir pruebas de carga y estrés obligatorias en la fase de QA.  
+- Establecer reuniones semanales de sincronización entre equipos distribuidos.  
+- Documentar en la wiki todos los problemas encontrados y sus soluciones aplicadas.  
+
+Resultados positivos:  
+- Una vez corregidos los problemas, la plataforma soportó más de 50.000 transacciones por hora sin fallas.  
+- El cliente calificó la experiencia como satisfactoria, lo que abrió la puerta a nuevos contratos con otras entidades financieras.  
+
+Conclusión:  
+La gestión del conocimiento fue clave para que el equipo pudiera aprender de los errores iniciales y documentar soluciones que serán útiles en proyectos futuros.  

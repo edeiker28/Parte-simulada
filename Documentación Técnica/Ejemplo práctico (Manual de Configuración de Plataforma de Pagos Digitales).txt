@@ -1,0 +1,25 @@
+Título: Configuración de Plataforma de Pagos Digitales  
+Versión: 2.1  
+Última actualización: Abril 2025  
+Autor: Equipo Backend  
+
+Descripción:  
+Este documento explica el procedimiento para configurar el módulo de pagos digitales, incluyendo ajustes de seguridad, conexiones con bancos internacionales y parámetros de rendimiento.  
+
+Pasos de configuración:  
+1. Instalar el módulo "PaymentCore" versión 4.5.  
+2. Configurar el API Gateway con los siguientes parámetros:  
+   - Timeout de conexión: 120 segundos.  
+   - Retries máximos: 3.  
+   - Token de autenticación: generado por OAuth 2.0.  
+
+Errores comunes y soluciones:  
+- **Error: Timeout en transacciones internacionales.**  
+  Solución: Ajustar timeout en el API Gateway a 120 segundos.  
+
+- **Error: Fallo en autenticación.**  
+  Solución: Verificar que el endpoint `/auth/token` esté activo y las credenciales estén vigentes.  
+
+Recomendaciones de seguridad:  
+- Rotar llaves de acceso cada 90 días.  
+- Habilitar logs de auditoría en todos los endpoints.  

@@ -1,0 +1,26 @@
+Título: FAQs – Integración de API para Clientes Financieros  
+Última actualización: Mayo 2025  
+Autor: Equipo de Soporte API  
+
+Pregunta 1: ¿Cómo autenticar un cliente usando OAuth 2.0?  
+Respuesta: Se debe consumir el endpoint `/auth/token` enviando el client_id y client_secret.  
+Ejemplo de solicitud:  
+POST /auth/token  
+{  
+   "client_id": "1234",  
+   "client_secret": "abcd",  
+   "grant_type": "client_credentials"  
+}  
+
+Pregunta 2: ¿Qué hacer si la API devuelve error 401 (No autorizado)?  
+Respuesta: Verificar que el token de acceso no haya expirado. Si está vencido, generar uno nuevo desde el endpoint `/auth/token`.  
+
+Pregunta 3: ¿Cómo manejar transacciones fallidas?  
+Respuesta:  
+- Validar que los parámetros enviados al API sean correctos.  
+- Consultar el log en el servidor para verificar si hubo problemas de red.  
+- Reintentar la transacción hasta 3 veces antes de marcarla como fallida.  
+
+Notas adicionales:  
+- Todos los clientes deben estar registrados en el sistema de autenticación centralizado.  
+- La API cuenta con límites de uso (rate limit) de 500 solicitudes por minuto por cliente.  
